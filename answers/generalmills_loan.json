@@ -1,0 +1,125 @@
+{
+  "document": "generalmills_loan.pdf",
+  "sha256": "edc62ea8eea4778131c5cdf5dee14a5947c34211b8a07d8997a854e96e64cac1",
+  "pages": [
+    115,
+    236
+  ],
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": null,
+      "found": true,
+      "value": 2700,
+      "page": 135,
+      "quote": "in the initial amount of Two Billion Seven Hundred Million Dollars ($2,700,000,000)"
+    },
+    {
+      "term": "maturity_date",
+      "facility": null,
+      "found": true,
+      "value": "2026-04-12",
+      "page": 151,
+      "quote": "means the earliest to occur of: (a) April 12, 2026"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": true,
+      "value": 2.5,
+      "page": 195,
+      "quote": "fiscal quarters of the Company to be less than 2.5 to 1.0"
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "commitments_cap",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": true,
+      "value": 150,
+      "page": 146,
+      "quote": "in an aggregate principal amount exceeding $150,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "document": "bestbuy_loan.pdf",
+  "sha256": "7d7ecf0d6c881ef45138c4471541ef571c788b6b9a9fd48f168606bc429806a6",
+  "pages": null,
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": null,
+      "found": true,
+      "value": 1250,
+      "page": 18,
+      "quote": "initial aggregate amount of the Lenders' Commitments is $1,250,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "facility": null,
+      "found": true,
+      "value": "2028-04-12",
+      "page": 18,
+      "quote": "Termination Date\" means (a) April 12, 2028"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": true,
+      "value": 3.5,
+      "page": 101,
+      "quote": "on the last day of any fiscal quarter to exceed 3.50 to 1.00"
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": true,
+      "value": 0.68,
+      "page": 11,
+      "quote": "A2/A or higher 0.000% 0.680% 0.070%"
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": true,
+      "value": 1.1,
+      "page": 11,
+      "quote": "0.100% 1.100% 0.150%"
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "commitments_cap",
+      "facility": null,
+      "found": true,
+      "value": 1875,
+      "page": 59,
+      "quote": "after giving effect to any Commitment Increase, the aggregate Commitments hereunder shall not exceed $1,875,000,000"
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": true,
+      "value": 150,
+      "page": 30,
+      "quote": "in an aggregate principal amount exceeding $150,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": true,
+      "value": 50,
+      "page": 17,
+      "quote": "representing 50% or more of the combined voting power"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

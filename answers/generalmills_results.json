@@ -1,0 +1,59 @@
+{
+  "document": "generalmills_results.pdf",
+  "sha256": "edc62ea8eea4778131c5cdf5dee14a5947c34211b8a07d8997a854e96e64cac1",
+  "pages": [
+    1,
+    95
+  ],
+  "answered_by": "Claude Opus 5.6, pasted reply",
+  "items": [
+    {
+      "term": "net_debt",
+      "found": false
+    },
+    {
+      "term": "ebitda",
+      "found": false
+    },
+    {
+      "term": "reported_leverage",
+      "found": false
+    },
+    {
+      "term": "net_interest",
+      "facility": null,
+      "found": true,
+      "value": 382,
+      "page": 18,
+      "quote": "Interest, net for fiscal 2023 totaled $382 million"
+    },
+    {
+      "term": "leverage_covenant",
+      "found": false
+    },
+    {
+      "term": "covenant_step_down",
+      "found": false
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": true,
+      "value": 2.5,
+      "page": 63,
+      "quote": "fixed charge coverage ratio of at least 2.5 times"
+    },
+    {
+      "term": "main_debt_maturity",
+      "facility": null,
+      "found": true,
+      "value": "2026-04",
+      "page": 25,
+      "quote": "Committed credit facility expiring April 2026"
+    },
+    {
+      "term": "undrawn_rcf",
+      "found": false
+    }
+  ]
+}

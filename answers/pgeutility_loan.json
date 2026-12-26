@@ -1,0 +1,119 @@
+{
+  "document": "pgeutility_loan.pdf",
+  "sha256": "cacc0237aa301a84abb625b6893273daa0c526cd2e9872dba6a8f59c5f996073",
+  "pages": [
+    267,
+    372
+  ],
+  "answered_by": "Claude Opus 5.6, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": "364-Day Tranche",
+      "found": true,
+      "value": 1500,
+      "page": 275,
+      "quote": "364-Day TrancheLenders is $1,500,000,000"
+    },
+    {
+      "term": "facility_size",
+      "facility": "18-Month Tranche",
+      "found": true,
+      "value": 1500,
+      "page": 274,
+      "quote": "for all 18-Month Tranche Lenders is $1,500,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "facility": "364-Day Tranche",
+      "found": true,
+      "value": "364 days after the Effective Date",
+      "page": 275,
+      "quote": "the date that is 364 days after the Effective Date"
+    },
+    {
+      "term": "maturity_date",
+      "facility": "18-Month Tranche Loans (Tranche A)",
+      "found": true,
+      "value": "2022-10-01",
+      "page": 275,
+      "quote": "18-Month Tranche Loans (Tranche A), October 1, 2022"
+    },
+    {
+      "term": "maturity_date",
+      "facility": "18-Month Tranche Loans (Tranche B)",
+      "found": true,
+      "value": "2022-01-01",
+      "page": 275,
+      "quote": "18-Month Tranche Loans (Tranche B), January 1, 2022"
+    },
+    {
+      "term": "leverage_covenant",
+      "found": false
+    },
+    {
+      "term": "covenant_step_up",
+      "found": false
+    },
+    {
+      "term": "covenant_step_down",
+      "found": false
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": true,
+      "value": 0.65,
+      "page": 330,
+      "quote": "to exceed 0.65 to 1.00"
+    },
+    {
+      "term": "interest_cover_covenant",
+      "found": false
+    },
+    {
+      "term": "minimum_liquidity",
+      "found": false
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": true,
+      "value": 2.0,
+      "page": 276,
+      "quote": "Eurodollar Loans under the 364-Day Tranche, 2.00% per annum"
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": true,
+      "value": 2.25,
+      "page": 276,
+      "quote": "Eurodollar Loans under the 18-Month Tranche, 2.25% per annum"
+    },
+    {
+      "term": "accordion",
+      "found": false
+    },
+    {
+      "term": "commitments_cap",
+      "found": false
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": true,
+      "value": 200,
+      "page": 332,
+      "quote": "exceeds in the aggregate $200,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": true,
+      "value": 35,
+      "page": 280,
+      "quote": "shares representing more than 35% of the voting power"
+    }
+  ]
+}

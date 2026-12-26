@@ -1,0 +1,125 @@
+{
+  "document": "pge_loan.pdf",
+  "sha256": "2e4285298432519d5ada4f95059a5193043673ced2d5c7a5384b905ebb6a90f2",
+  "pages": [
+    160,
+    277
+  ],
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": null,
+      "found": true,
+      "value": 500,
+      "page": 170,
+      "quote": "The original amount of the Total Commitments is $500,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "facility": null,
+      "found": true,
+      "value": "2025-06-22",
+      "page": 192,
+      "quote": "Effective DateJune 22, 2025 or such later date"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": true,
+      "value": 2.0,
+      "page": 162,
+      "quote": "1 Higher than BB/Ba2/BB 1.00% 2.00%"
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": true,
+      "value": 4.25,
+      "page": 162,
+      "quote": "6 Lower than B/B2/B 3.25% 4.25%"
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": true,
+      "value": 150,
+      "page": 197,
+      "quote": "in the aggregate for all increases, $150,000,000"
+    },
+    {
+      "term": "commitments_cap",
+      "facility": null,
+      "found": true,
+      "value": 650,
+      "page": 199,
+      "quote": "cause the Total Commitments to exceed $650,000,000"
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": true,
+      "value": 200,
+      "page": 245,
+      "quote": "principal amount of which exceeds in the aggregate $200,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": true,
+      "value": 35,
+      "page": 169,
+      "quote": "representing more than 35% of the voting power"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": true,
+      "value": 0.7,
+      "page": 235,
+      "quote": "to exceed 0.70 to 1.00",
+      "asked_later": true
+    }
+  ]
+}

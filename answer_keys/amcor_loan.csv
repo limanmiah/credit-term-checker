@@ -1,0 +1,13 @@
+term,kind,correct_value,page,question
+facility_size,money,1875,137,Total commitments under the facility at signing.
+maturity_date,date,4/26/2027,150,"The final maturity or termination date of the facility, before any extension."
+leverage_covenant,ratio,3.9,203,The maximum leverage ratio the borrower must stay within in normal times.
+covenant_step_up,ratio,4.25,203,"Any higher leverage limit allowed temporarily, for example after a large acquisition."
+interest_cover_covenant,ratio,none,n/a,The minimum interest cover (or fixed charge cover) ratio the borrower must keep above.
+minimum_liquidity,money,none,n/a,"The minimum liquidity or cash the borrower must hold, if there is such a covenant."
+lowest_margin,percent,0.875,131,"The lowest margin over the benchmark rate (for example SOFR or SONIA) in the pricing grid, in percent."
+highest_margin,percent,1.5,131,"The highest margin over the benchmark rate in the pricing grid, in percent."
+accordion,money,500,173,The most by which total commitments can be INCREASED after signing (the accordion). Not the total after the increase.
+commitments_cap,money,none,n/a,The most that TOTAL commitments can reach after any increase.
+cross_default_threshold,money,150,150,"The amount of other debt that counts as material, so that a default on it triggers a default here."
+change_of_control_threshold,percent,40,136,The share of voting power whose acquisition counts as a change of control.

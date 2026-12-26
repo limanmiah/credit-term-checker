@@ -1,0 +1,154 @@
+{
+  "document": "pepsico_loan.pdf",
+  "sha256": "8e8f99f270b065e105636f54b2684f4c4170b3fc80845ae2f393bf66f3291d2c",
+  "pages": null,
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": "364 Day",
+      "found": true,
+      "value": 4200,
+      "page": 2,
+      "quote": "a new $4,200,000,000 364 day unsecured revolving credit agreement"
+    },
+    {
+      "term": "facility_size",
+      "facility": "Five Year",
+      "found": true,
+      "value": 4200,
+      "page": 2,
+      "quote": "a new $4,200,000,000 five year unsecured revolving credit agreement"
+    },
+    {
+      "term": "maturity_date",
+      "facility": "364 Day",
+      "found": true,
+      "value": "2024-05-24",
+      "page": 20,
+      "quote": "Termination Date\" means May 24, 2024"
+    },
+    {
+      "term": "maturity_date",
+      "facility": "Five Year",
+      "found": true,
+      "value": "2028-05-26",
+      "page": 98,
+      "quote": "means the earlier of (a) May 26, 2028"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "commitments_cap",
+      "facility": "364 Day",
+      "found": true,
+      "value": 4950,
+      "page": 25,
+      "quote": "aggregate amount of the Commitments shall not exceed $4,950,000,000"
+    },
+    {
+      "term": "commitments_cap",
+      "facility": "Five Year",
+      "found": true,
+      "value": 4950,
+      "page": 102,
+      "quote": "Revolving Credit Commitments shall not exceed $4,950,000,000"
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": "364 Day",
+      "found": true,
+      "value": 500,
+      "page": 51,
+      "quote": "outstanding in a principal or notional amount of at least $500,000,000"
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": "Five Year",
+      "found": true,
+      "value": 500,
+      "page": 131,
+      "quote": "outstanding in a principal or notional amount of at least $500,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

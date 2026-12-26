@@ -1,0 +1,114 @@
+{
+  "document": "amcor_loan.pdf",
+  "sha256": "adddeda2984e18100c35996823a2f4ec09107c7e0e8c2515a9ebd76b15773c2a",
+  "pages": [
+    124,
+    248
+  ],
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "found": true,
+      "value": 1875,
+      "page": 137,
+      "quote": "Commitments as of the Effective Date is US$1,875,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "found": true,
+      "value": "2027-04-26",
+      "page": 150,
+      "quote": "“Maturity Date” means April 26, 2027"
+    },
+    {
+      "term": "leverage_covenant",
+      "found": true,
+      "value": 3.9,
+      "page": 203,
+      "quote": "as of the last day of any Test Period to exceed 3.90 to 1.00"
+    },
+    {
+      "term": "covenant_step_up",
+      "found": true,
+      "value": 4.25,
+      "page": 203,
+      "quote": "be increased to 4.25 to 1.00"
+    },
+    {
+      "term": "interest_cover_covenant",
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "found": true,
+      "value": 0.875,
+      "page": 131,
+      "quote": "Category 1  A3/A- or higher   87.5   0.0   9.0"
+    },
+    {
+      "term": "highest_margin",
+      "found": true,
+      "value": 1.5,
+      "page": 131,
+      "quote": "Category 5  Lower than Baa3/BBB-   150.0   50.0   25.0"
+    },
+    {
+      "term": "accordion",
+      "found": true,
+      "value": 500,
+      "page": 173,
+      "quote": "established pursuant to this paragraph shall not be greater than US$500,000,000"
+    },
+    {
+      "term": "commitments_cap",
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "cross_default_threshold",
+      "found": true,
+      "value": 150,
+      "page": 150,
+      "quote": "aggregate principal amount equal to or exceeding US$150,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "found": true,
+      "value": 40,
+      "page": 136,
+      "quote": "representing more than 40% of the aggregate ordinary voting power"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

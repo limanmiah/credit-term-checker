@@ -1,0 +1,52 @@
+{
+  "document": "kraftheinz_results.pdf",
+  "sha256": "df1340e7b002e5f412d4c9073292d0f48a2988fd347d5a4f44d017b9680fbae2",
+  "pages": null,
+  "answered_by": "Claude Opus 5.6, pasted reply",
+  "items": [
+    {
+      "term": "net_debt",
+      "found": false
+    },
+    {
+      "term": "ebitda",
+      "facility": null,
+      "found": true,
+      "value": 6100,
+      "page": 29,
+      "quote": "Adjusted EBITDA decreased 13.7% to $6.1 billion in 2019"
+    },
+    {
+      "term": "reported_leverage",
+      "found": false
+    },
+    {
+      "term": "net_interest",
+      "found": false
+    },
+    {
+      "term": "leverage_covenant",
+      "found": false
+    },
+    {
+      "term": "covenant_step_down",
+      "found": false
+    },
+    {
+      "term": "interest_cover_covenant",
+      "found": false
+    },
+    {
+      "term": "main_debt_maturity",
+      "facility": null,
+      "found": true,
+      "value": "2023-07-06",
+      "page": 100,
+      "quote": "from July 6, 2021 to July 6, 2023"
+    },
+    {
+      "term": "undrawn_rcf",
+      "found": false
+    }
+  ]
+}

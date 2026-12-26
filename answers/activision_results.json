@@ -1,0 +1,67 @@
+{
+  "document": "activision_results.pdf",
+  "sha256": "b25b955085f98c009e802e9fa5f3674e3c317d2d38e79ff0b58bdf1bc4ac587b",
+  "pages": [
+    1,
+    150
+  ],
+  "answered_by": "Claude Opus 5.6, pasted reply",
+  "items": [
+    {
+      "term": "net_debt",
+      "found": false
+    },
+    {
+      "term": "ebitda",
+      "found": false
+    },
+    {
+      "term": "reported_leverage",
+      "found": false
+    },
+    {
+      "term": "net_interest",
+      "found": false
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": true,
+      "value": 4.0,
+      "page": 72,
+      "quote": "of 4.00 to 1.00, which will decrease"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": true,
+      "value": 3.5,
+      "page": 72,
+      "quote": "which will decrease to 3.50 to 1.00"
+    },
+    {
+      "term": "interest_cover_covenant",
+      "found": false
+    },
+    {
+      "term": "main_debt_maturity",
+      "facility": "Term Loan",
+      "found": true,
+      "value": "2020-10",
+      "page": 46,
+      "quote": "(the \"Term Loan\"), maturing in October 2020"
+    },
+    {
+      "term": "main_debt_maturity",
+      "facility": "Tranche A Term Loans",
+      "found": true,
+      "value": "2020-10-11",
+      "page": 71,
+      "quote": "Tranche A Term Loans are scheduled to mature on October 11, 2020"
+    },
+    {
+      "term": "undrawn_rcf",
+      "found": false
+    }
+  ]
+}

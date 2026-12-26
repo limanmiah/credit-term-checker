@@ -1,0 +1,8 @@
+# Source PDFs and prompts hold other people's documents, so they stay off GitHub
+documents/*.pdf
+prompts/
+replies/
+__pycache__/
+.pytest_cache/
+.venv/
+.env

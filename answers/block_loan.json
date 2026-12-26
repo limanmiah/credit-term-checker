@@ -1,0 +1,125 @@
+{
+  "document": "block_loan.pdf",
+  "sha256": "16b87667a402590a47e302cb305cca02aadae1c4e3ac968510e9b05fe22cdccc",
+  "pages": [
+    199,
+    360
+  ],
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": null,
+      "found": true,
+      "value": 500,
+      "page": 215,
+      "quote": "aggregate amount of the Lenders' Commitments as of the Effective Date is $500,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "facility": null,
+      "found": true,
+      "value": "2024-05-01",
+      "page": 227,
+      "quote": "\"Maturity Date\" means (a) May 1, 2024"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": true,
+      "value": 250,
+      "page": 291,
+      "quote": "to be less than $250,000,000"
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": true,
+      "value": 1.25,
+      "page": 205,
+      "quote": "Applicable Rate for SOFR Loans 1.250%"
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": true,
+      "value": 1.75,
+      "page": 205,
+      "quote": "1.500% 1.750% Applicable Rate for SOFR"
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": true,
+      "value": 413,
+      "page": 261,
+      "quote": "the greater of (x) $413,000,000"
+    },
+    {
+      "term": "commitments_cap",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": true,
+      "value": 100,
+      "page": 227,
+      "quote": "in a principal amount exceeding $100,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": true,
+      "value": 35,
+      "page": 214,
+      "quote": "representing more than 35% of the aggregate ordinary voting power"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "document": "amazon_loan.pdf",
+  "sha256": "75d71a60e49bc60d69f6b2a79e38bd73c124ab18ed9f3f3657860614b8404d7a",
+  "pages": [
+    99,
+    193
+  ],
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": null,
+      "found": true,
+      "value": 7000,
+      "page": 106,
+      "quote": "As of the Closing Date, the Aggregate Commitments equal $7,000,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "facility": null,
+      "found": true,
+      "value": "2023-06-23",
+      "page": 121,
+      "quote": "means the later of (a) June 23, 2023"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": true,
+      "value": 0.5,
+      "page": 107,
+      "quote": "Eurocurrency Rate Loans or SONIA Loans, 0.50% per annum"
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": true,
+      "value": 0.5,
+      "page": 107,
+      "quote": "Eurocurrency Rate Loans or SONIA Loans, 0.50% per annum"
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "commitments_cap",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": true,
+      "value": 50,
+      "page": 111,
+      "quote": "directly or indirectly, of 50% or more of the equity securities"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

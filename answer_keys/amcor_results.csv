@@ -1,0 +1,8 @@
+term,kind,correct_value,page,question
+net_debt,money,6057,5,Group net debt at the latest balance sheet date.
+ebitda,money,2018,12,"Adjusted (or Trading) EBITDA for the latest full year, for the whole group."
+reported_leverage,ratio,3,5,The net debt to EBITDA ratio the company itself reports at the latest balance sheet date.
+net_interest,money,259,8,Net interest expense (net finance costs) for the latest full year.
+leverage_covenant,ratio,none,,The maximum leverage ratio allowed under the company's debt facilities.
+main_debt_maturity,date,none,,The maturity date of the main corporate loan or revolving facility.
+undrawn_rcf,money,none,,The undrawn amount of the revolving credit facility at the latest balance sheet date.

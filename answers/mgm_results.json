@@ -1,0 +1,75 @@
+{
+  "document": "mgm_results.pdf",
+  "sha256": "136083e95121205cf6f51530a38750a3d87bb2a886aa9daf161ae0776fa0d18a",
+  "pages": [
+    1,
+    125
+  ],
+  "answered_by": "Claude Opus 5.6, pasted reply",
+  "items": [
+    {
+      "term": "net_debt",
+      "found": false
+    },
+    {
+      "term": "ebitda",
+      "found": false
+    },
+    {
+      "term": "reported_leverage",
+      "found": false
+    },
+    {
+      "term": "net_interest",
+      "facility": null,
+      "found": true,
+      "value": 694.773,
+      "page": 45,
+      "quote": "Interest expense, net of amounts capitalized 694,773"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": "MGM China",
+      "found": true,
+      "value": 6.0,
+      "page": 51,
+      "quote": "the maximum total leverage ratio to 6.00 to 1.00"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": "MGM China",
+      "found": true,
+      "value": 4.5,
+      "page": 51,
+      "quote": "June 30, 2018 and 4.50 to 1.00 at September 30, 2018"
+    },
+    {
+      "term": "interest_cover_covenant",
+      "found": false
+    },
+    {
+      "term": "main_debt_maturity",
+      "facility": "revolving facility",
+      "found": true,
+      "value": "2021-04",
+      "page": 50,
+      "quote": "revolving facility will mature in April 2021"
+    },
+    {
+      "term": "main_debt_maturity",
+      "facility": "MGM China",
+      "found": true,
+      "value": "2019-04",
+      "page": 51,
+      "quote": "The credit facility matures in April 2019"
+    },
+    {
+      "term": "undrawn_rcf",
+      "facility": null,
+      "found": true,
+      "value": 1200,
+      "page": 14,
+      "quote": "$1.2 billion of available borrowing capacity under our senior secured credit facility"
+    }
+  ]
+}

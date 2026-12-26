@@ -1,0 +1,75 @@
+{
+  "document": "amcor_results.pdf",
+  "sha256": "d155b7808e78167831648f476b7e3578e2d98645dee30862bbef4ff50fa24bf4",
+  "pages": null,
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "net_debt",
+      "found": true,
+      "value": 6057,
+      "page": 5,
+      "quote": "Net debt was $6,057 million at June 30, 2023"
+    },
+    {
+      "term": "ebitda",
+      "found": true,
+      "value": 2018,
+      "page": 12,
+      "quote": "Adjusted EBITDA  2,117  2,018"
+    },
+    {
+      "term": "reported_leverage",
+      "found": true,
+      "value": 3.0,
+      "page": 5,
+      "quote": "month EBITDA, was 3.0 times"
+    },
+    {
+      "term": "net_interest",
+      "found": true,
+      "value": 259,
+      "page": 12,
+      "quote": "Interest expense, net  135  135  259  259"
+    },
+    {
+      "term": "leverage_covenant",
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "main_debt_maturity",
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "undrawn_rcf",
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

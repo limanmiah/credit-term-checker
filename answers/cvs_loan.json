@@ -1,0 +1,125 @@
+{
+  "document": "cvs_loan.pdf",
+  "sha256": "3f84bc642630b314d293c2c727b086549a0403a9d8653d6058001c79768febea",
+  "pages": [
+    48,
+    102
+  ],
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": null,
+      "found": true,
+      "value": 2500,
+      "page": 48,
+      "quote": "The Aggregate Commitment Amount on the Effective Date is $2,500,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "facility": null,
+      "found": true,
+      "value": "2017-12-31",
+      "page": 51,
+      "quote": "the earlier of (i) December 31, 2017"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": true,
+      "value": 0.795,
+      "page": 49,
+      "quote": "0.000% 0.795% 0.080%"
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": true,
+      "value": 1.5,
+      "page": 49,
+      "quote": "0.500% 1.500% 0.250%"
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "commitments_cap",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": true,
+      "value": 75,
+      "page": 87,
+      "quote": "Obligations in an aggregate Consolidated amount in excess of $75,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": true,
+      "value": 35,
+      "page": 50,
+      "quote": "beneficial ownership of securities having 35% or more of the ordinary voting power"
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": true,
+      "value": 0.6,
+      "page": 86,
+      "quote": "at the end of any fiscal quarter to exceed 0.6 :1.0",
+      "asked_later": true
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}

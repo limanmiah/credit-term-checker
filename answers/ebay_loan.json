@@ -1,0 +1,125 @@
+{
+  "document": "ebay_loan.pdf",
+  "sha256": "2183a750fd4da17368e2326ecc62e05497a3c00857f1b13d24be8c183ee43a10",
+  "pages": [
+    72,
+    188
+  ],
+  "answered_by": "Claude Opus 5.5, pasted reply",
+  "items": [
+    {
+      "term": "facility_size",
+      "facility": null,
+      "found": true,
+      "value": 2000,
+      "page": 87,
+      "quote": "aggregate original amount of the Commitments as of the Closing Date is US$2,000,000,000"
+    },
+    {
+      "term": "maturity_date",
+      "facility": null,
+      "found": true,
+      "value": "2025-03-06",
+      "page": 100,
+      "quote": "\"Maturity Date\" means March 6, 2025"
+    },
+    {
+      "term": "leverage_covenant",
+      "facility": null,
+      "found": true,
+      "value": 4.0,
+      "page": 152,
+      "quote": "to be greater than 4.00 to 1.00"
+    },
+    {
+      "term": "covenant_step_up",
+      "facility": null,
+      "found": true,
+      "value": 4.5,
+      "page": 152,
+      "quote": "be increased to 4.50 to 1.00"
+    },
+    {
+      "term": "interest_cover_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "minimum_liquidity",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "lowest_margin",
+      "facility": null,
+      "found": true,
+      "value": 0.875,
+      "page": 79,
+      "quote": "0.875% 0.000% 0.070%"
+    },
+    {
+      "term": "highest_margin",
+      "facility": null,
+      "found": true,
+      "value": 1.375,
+      "page": 79,
+      "quote": "1.375% 0.375% 0.175%"
+    },
+    {
+      "term": "accordion",
+      "facility": null,
+      "found": true,
+      "value": 1000,
+      "page": 125,
+      "quote": "(for all such requests) not exceeding US$1,000,000,000"
+    },
+    {
+      "term": "commitments_cap",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null
+    },
+    {
+      "term": "cross_default_threshold",
+      "facility": null,
+      "found": true,
+      "value": 300,
+      "page": 110,
+      "quote": "\"Threshold Amount\" means US$300,000,000"
+    },
+    {
+      "term": "change_of_control_threshold",
+      "facility": null,
+      "found": true,
+      "value": 50,
+      "page": 87,
+      "quote": "directly or indirectly, of 50% or more of the equity securities"
+    },
+    {
+      "term": "covenant_step_down",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    },
+    {
+      "term": "debt_to_capital_covenant",
+      "facility": null,
+      "found": false,
+      "value": null,
+      "page": null,
+      "quote": null,
+      "asked_later": true
+    }
+  ]
+}
